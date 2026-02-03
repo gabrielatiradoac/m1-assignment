@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Module 1 Mini Website - m1-assignment" />
+    <title>m1-assignment | Mini Site</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">◆</span>
+          <span class="brand-text">m1-assignment</span>
+        </div>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#about">about</a>
+          <a href="#projects">projects</a>
+          <a href="#contact">contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn ghost" id="themeBtn" type="button" aria-pressed="false">
+            toggle theme
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Module 1 mini website</p>
+            <h1 class="hero-title">Simple Mini Site - For Project</h1>
+            <p class="hero-subtitle">
+              Mini site body content. 
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn primary" href="#projects">see sections</a>
+              <a class="btn" href="#contact">contact</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="pill">
+                <span class="pill-label">status</span>
+                <span class="pill-value" id="statusText">ready</span>
+              </div>
+              <div class="pill">
+                <span class="pill-label">local time</span>
+                <span class="pill-value" id="clock">--:--</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card" role="presentation">
+            <div class="card-inner">
+              <h2 class="card-title">Mini Website Includes</h2>
+              <ul class="checklist">
+                <li>Responsive layout</li>
+                <li>Theme toggle</li>
+                <li>Live clock</li>
+                <li>Small form interaction</li>
+              </ul>
+              <p class="card-note">
+                Paragraph for future content
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <h2>about</h2>
+            <p>A short intro section to customize in the future.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="panel">
+              <h3>Goal</h3>
+              <p>
+                Here I will create a simple static website and deploy it live using GitHub + Netlify.
+              </p>
+            </article>
+
+            <article class="panel">
+              <h3>Tech</h3>
+              <p>
+                HTML + CSS + JavaScript only
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2>sections</h2>
+            <p>Three simple cards.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <h3>Section 1</h3>
+              <p>
+                Short description here. 
+              </p>
+              <button class="btn small" type="button" data-action="ping">
+                click me
+              </button>
+            </article>
+
+            <article class="card">
+              <h3>Section 2</h3>
+              <p>
+                A screenshot link, a small list, or a
+                short write-up.
+              </p>
+              <a class="btn small" href="#contact">go to contact</a>
+            </article>
+
+            <article class="card">
+              <h3>Section 3</h3>
+              <p>
+                Static Site
+              </p>
+              <span class="tag" id="deployHint">deploy ready</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <h2>contact</h2>
+            <p>Demo Form.</p>
+          </div>
+
+          <form class="form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">name</label>
+              <input id="name" name="name" type="text" placeholder="your name" required minlength="2" />
+              <small class="help" id="nameHelp"></small>
+            </div>
+
+            <div class="field">
+              <label for="email">email</label>
+              <input id="email" name="email" type="email" placeholder="you@email.com" required />
+              <small class="help" id="emailHelp"></small>
+            </div>
+
+            <div class="field">
+              <label for="message">message</label>
+              <textarea id="message" name="message" rows="4" placeholder="write something..." required minlength="8"></textarea>
+              <small class="help" id="messageHelp"></small>
+            </div>
+
+            <button class="btn primary" type="submit">send</button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> m1-assignment</p>
+        <p class="muted">
+          built for a static deploy assignment · <a href="#main">back to top</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
